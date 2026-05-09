@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<title>to do list</title>
+
+
+<style>
+
+body{
+    font-family:arial;
+    padding:20px;
+}
+
+
+
+li{
+    margin:10px 0;
+}
+
+</style>
+
+
+</head>
+
+
+
+
+<body>
+
+<h2>Todo List</h2>
+
+
+<input type="text" id="taskInput" placeholder="Enter task">
+
+<button onclick="addTask()">Add</button>
+
+<ul id="taskList"></ul>
+
+  <script>
+
+function addTask(){
+
+let input = document.getElementById("taskInput");
+let taskText = input.value;
+
+if(taskText===""){
+
+    alert("please enter task");
+
+    return;
+}
+
+let li = document.createElement("li")
+li.innerText=taskText;
+let deleteBtn =document.createElement("button");
+deleteBtn.innerText="delete";
+deleteBtn.onclick=function(){
+li.remove();
+};
+
+li.appendChild(deleteBtn);
+
+
+document.getElementById("taskList").appendChild(li);
+
+input.value="";
+
+
+
+}
+
+
+
+  </script>
+
+
+</body>
+
+
+
+
+
+</html>

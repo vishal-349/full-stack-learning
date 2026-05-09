@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <title>Simple Todo</title>
+
+  <style>
+
+    body {
+      font-family: Arial;
+      padding: 20px;
+    }
+
+    li {
+      margin: 10px 0;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <h2>Todo List</h2>
+
+  <!-- Input -->
+  <input
+    type="text"
+    id="taskInput"
+    placeholder="Enter task"
+  >
+
+  <!-- Button -->
+  <button onclick="addTask()">
+    Add
+  </button>
+
+  <!-- Task List -->
+  <ul id="taskList"></ul>
+
+
+  <script>
+
+    function addTask() {
+
+      // STEP 1
+      // Input box pakdo
+
+      let input = document.getElementById("taskInput");
+
+
+
+      // STEP 2
+      // Input ki value nikalo
+
+      let taskText = input.value;
+
+
+
+      // STEP 3
+      // Empty check
+
+      if (taskText === "") {
+
+        alert("Please enter task");
+
+        return;
+
+      }
+
+
+
+      // STEP 4
+      // New li banao
+
+      let li = document.createElement("li");
+
+
+
+      // STEP 5
+      // li me text dalo
+
+      li.innerText = taskText;
+
+
+
+      // STEP 6
+      // Delete button banao
+
+      let deleteBtn = document.createElement("button");
+
+
+
+      // STEP 7
+      // Button text
+
+      deleteBtn.innerText = "Delete";
+
+
+
+      // STEP 8
+      // Delete functionality
+
+      deleteBtn.onclick = function () {
+
+        li.remove();
+
+      };
+
+
+
+      // STEP 9
+      // li ke andar button dalo
+
+      li.appendChild(deleteBtn);
+
+
+
+      // STEP 10
+      // ul me li dalo
+
+      document
+        .getElementById("taskList")
+        .appendChild(li);
+
+
+
+      // STEP 11
+      // Input clear
+
+      input.value = "";
+
+    }
+
+  </script>
+
+</body>
+
+</html>

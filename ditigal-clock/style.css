@@ -1,0 +1,42 @@
+*{
+
+    margin:0;
+    padding:0px;
+    box-sizing:border-box;
+
+}
+
+body{
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background-color: beige;
+font-family: "sogoe UI" , sans-serif;
+
+}
+
+.container{
+
+    background-color:  #1e1e1e;
+    padding: 30px 60px;
+    border-radius: 12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    justify-content: center;
+    align-items: center;
+
+}
+
+.clock{
+    display:flex;
+    align-items:center;
+    gap:20px;
+
+}
+
+.clock span {
+    font-size: 50px;
+    color: #00e5ff;
+    font-weight: bold;
+}

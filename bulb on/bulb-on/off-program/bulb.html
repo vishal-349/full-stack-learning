@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+
+
+<html>
+
+
+<head>
+
+    <style>
+
+        body{
+            margin:0;
+            padding:0;
+            height:100vh;
+
+        }
+
+        .bulb{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            height:100vh;
+        
+
+
+        }
+
+        .bulb img{
+            cursor:pointer;
+        }
+    </style>
+</head>
+
+
+<body>
+
+
+
+<script>
+
+
+function turnoff(){
+
+let image=document.getElementById("image");
+
+if(image.src.match("onbulb")){
+image.src = "ofbulb.jpeg";
+}else{
+    image.src = "onbulb.jpeg";
+}
+
+
+}
+
+
+
+
+</script>
+
+
+
+    <div class="bulb">
+
+
+<img src="ofbulb.jpeg" alt="ofbulb" id="image" onclick="turnoff()">
+
+    </div>
+
+
+
+
+
+</body>
+
+
+
+
+</html>

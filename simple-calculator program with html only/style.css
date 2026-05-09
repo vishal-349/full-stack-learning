@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #444;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background: #ddd;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Display */
+.display input {
+    width: 100%;
+    height: 50px;
+    margin-bottom: 10px;
+    font-size: 20px;
+    text-align: right;
+    padding: 10px;
+}
+
+/* Rows */
+.row1, .row2, .row3, .row4 {
+    display: flex;
+}
+
+/* Buttons */
+input[type="button"] {
+    flex: 1;
+    margin: 5px;
+    height: 50px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* Operators */
+input[value="+"],
+input[value="-"],
+input[value="*"],
+input[value="/"],
+input[value="="] {
+    background-color: #333;
+    color: white;
+}
+
+/* Clear button */
+input[value="C"] {
+    background-color: red;
+    color: white;
+}

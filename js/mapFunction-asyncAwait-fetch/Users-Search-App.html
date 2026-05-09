@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <title>Users search app</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+
+
+<body>
+
+<div class="container mt-4">
+
+<h2 class="mb-3">users list</h2>
+
+ <!-- Search Input -->
+  <input type="text" id="searchInput" class="form-control mb-4" placeholder="Search users...">
+
+  <!-- Loader -->
+  <div id="loader" class="text-center">Loading...</div>
+
+  <!-- Users Container -->
+  <div class="row" id="userContainer"></div>
+
+</div>
+
+<script>
+
+let allUsers = [];
+
+async function getUsers(){
+
+try{
+
+    const res = await fetch ("https://jsonplaceholder.typicode.com/users");
+    const users = await res.json();
+
+
+    allUsers = users;
+    displayUsers(users);
+
+document.getElementById("loader").style.display = "none";
+
+}catch(error){
+    document.getElementById("loader").innerText = "Error loading data";
+}
+}
+
+function displayUsers(users){
+const container = document.getElementById("userContainer");
+const cards = users.map(user=>`
+ <div class="col-md-4 mb-4">
+      <div class="card p-3 shadow-sm">
+        <h5>${user.name}</h5>
+        <p>${user.email}</p>
+      </div>
+    </div>
+
+`).join("");
+container.innerHTML = cards;
+}
+
+document.getElementById("searchInput").addEventListener("input" , function(e){
+
+const value = e.target.value.toLowerCase();
+
+const filtered = allUsers.filter(user=>
+    user.name.toLowerCase().includes(value)
+);
+displayUsers(filtered);
+
+
+})
+
+
+
+
+getUsers();
+    
+</script>
+
+
+
+</body>
+
+
+
+
+</html>
+

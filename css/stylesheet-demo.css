@@ -1,0 +1,170 @@
+
+*{
+
+    padding:0px;
+    margin:0px;
+    box-sizing:border-box;
+}
+
+body{
+    margin:0px;
+}
+
+ul{
+
+
+  justify-content:center;
+    display:flex;
+    width:100;
+    list-style:none;
+     background:black;
+   
+   
+
+
+
+}
+
+li a{
+
+text-decoration:none;
+padding:20px;
+color:white;
+  background-color:black;
+   display:block;
+
+}
+
+li a:hover{
+
+    background-color:grey;
+    color:black;
+   
+}
+
+.hero img{
+
+height:500px;
+width:100%;
+display:block;
+
+
+}
+
+
+.hero{
+
+    position:relative;
+}
+
+
+.hero-text{
+    position:absolute;   
+    bottom:40px;      
+    left:50%;
+    transform:translateX(-50%);
+    color:white;
+    text-align:center;
+}
+
+.main-text{
+
+    text-align:center;
+   margin:60px auto;
+   max-width:800px;
+   padding:0 20px;
+}
+
+.main-text p{
+   margin:10px;
+}
+
+.main-text h1{
+    letter-spacing:4px;
+    font-weight:400;
+    margin:10px;
+}
+
+.name-image{
+    display:flex;
+    justify-content:center;
+    gap:100px;
+    margin-top:60px;
+}
+
+.member{
+    text-align:center;
+}
+
+.member img{
+    width:200px;
+    margin-top:15px;
+}
+
+
+.contact{
+
+    margin:60px auto;
+   
+    text-align:center;
+    
+}
+
+.contact h2{
+
+letter-spacing:4px;
+font-weight:400px;
+
+}
+
+.contact p{
+
+padding:30px;
+
+}
+
+.name{
+
+    margin: 20px;
+}
+
+.send{
+
+    background-color:black;
+    color:white;
+    font-size:20px;
+}
+
+.send:hover{
+
+    background-color:grey;
+    color:black;
+}
+
+.road-image{
+
+
+}
+
+.icons{
+
+    margin:60px auto;
+    text-align:center;
+   
+    
+}
+
+.powered-by{
+
+bottom:80px;
+    text-align:center;
+}
+
+.contact input{
+
+      border: solid;
+      height:30px;
+      width:250px;
+
+      border-radius:5px;
+}

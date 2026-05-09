@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+<form>
+
+    <!-- Display -->
+    <div class="display">
+        <input type="text" id="display" readonly>
+    </div>
+
+    <!-- Row 1 -->
+    <div class="row1">
+        <input type="button" value="7" onclick="document.getElementById('display').value += '7'">
+        <input type="button" value="8" onclick="document.getElementById('display').value += '8'">
+        <input type="button" value="9" onclick="document.getElementById('display').value += '9'">
+        <input type="button" value="+" onclick="document.getElementById('display').value += '+'">
+    </div>
+
+    <!-- Row 2 -->
+    <div class="row2">
+        <input type="button" value="4" onclick="document.getElementById('display').value += '4'">
+        <input type="button" value="5" onclick="document.getElementById('display').value += '5'">
+        <input type="button" value="6" onclick="document.getElementById('display').value += '6'">
+        <input type="button" value="-" onclick="document.getElementById('display').value += '-'">
+    </div>
+
+    <!-- Row 3 -->
+    <div class="row3">
+        <input type="button" value="1" onclick="document.getElementById('display').value += '1'">
+        <input type="button" value="2" onclick="document.getElementById('display').value += '2'">
+        <input type="button" value="3" onclick="document.getElementById('display').value += '3'">
+        <input type="button" value="*" onclick="document.getElementById('display').value += '*'">
+    </div>
+
+    <!-- Row 4 -->
+    <div class="row4">
+        <input type="button" value="C" onclick="document.getElementById('display').value = ''">
+        <input type="button" value="0" onclick="document.getElementById('display').value += '0'">
+<input type="button" value="=" onclick="document.getElementByid('display').value=eval(document.getElementByid(dispaly).value)">
+        <input type="button" value="/" onclick="document.getElementById('display').value += '/'">
+    </div>
+
+</form>
+</div>
+
+</body>
+</html>
